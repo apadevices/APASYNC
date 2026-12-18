@@ -1,0 +1,37 @@
+# APASYNC — Arduino IDE syntax highlighting
+# Format: <keyword><TAB><type>
+
+# ── Class / types (KEYWORD1) ─────────────────────────────────────────────────
+ApaSync	KEYWORD1
+ApaSyncLinkState	KEYWORD1
+ApaSyncCommandHandler	KEYWORD1
+
+# ── Methods (KEYWORD2) ──────────────────────────────────────────────────────
+addSendBlock	KEYWORD2
+addReceiveBlock	KEYWORD2
+onCommand	KEYWORD2
+begin	KEYWORD2
+update	KEYWORD2
+hasNewData	KEYWORD2
+sendCommand	KEYWORD2
+isCommandPending	KEYWORD2
+lastCommandFailed	KEYWORD2
+getLinkState	KEYWORD2
+getErrorCount	KEYWORD2
+
+# ── Constants (LITERAL1) ─────────────────────────────────────────────────────
+APASYNC_LIB_VERSION	LITERAL1
+APASYNC_NO_LINK	LITERAL1
+APASYNC_OK	LITERAL1
+APASYNC_LOST	LITERAL1
+APASYNC_MISMATCH	LITERAL1
+APASYNC_MAX_BLOCKS	LITERAL1
+APASYNC_RX_BUFFER_SIZE	LITERAL1
+APASYNC_MAX_PAYLOAD	LITERAL1
+APASYNC_MAX_BLOCK_ID	LITERAL1
+APASYNC_CHECK_MS	LITERAL1
+APASYNC_HEARTBEAT_MS	LITERAL1
+APASYNC_LINK_TIMEOUT_MS	LITERAL1
+APASYNC_CMD_RETRY_MS	LITERAL1
+APASYNC_BYTE_TIMEOUT_MS	LITERAL1
+APASYNC_PACKET_GAP_MS	LITERAL1
