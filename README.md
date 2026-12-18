@@ -1,4 +1,4 @@
-<p align="center"><img src="extras/logo.png" width="600" alt="APASYNC"></p>
+<p align="center"><img src="extras/logo.jpeg" width="600" alt="APASYNC"></p>
 
 # APASYNC
 
